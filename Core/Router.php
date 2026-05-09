@@ -45,7 +45,7 @@ class Router
     public function handle(Request $request): Response
     {
         $uri = $request->server('REQUEST_URI');
-        $csrfBypassRoutes = ['/restoran/api', '/yonetim/api'];
+        $csrfBypassRoutes = ['/restoran/api', '/yonetim/api', '/chatbot/mesaj'];
         $shouldBypass = false;
         foreach ($csrfBypassRoutes as $route) {
             if (str_contains($uri, $route)) {
